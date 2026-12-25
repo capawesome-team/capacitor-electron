@@ -56,16 +56,10 @@ The Electron platform is typically used to bring an existing Capacitor app to th
 ## Installation
 
 You can use our **AI-Assisted Setup** to add the platform.
-Add the [Capawesome Skills](https://github.com/capawesome-team/skills) to your AI tool using the following command:
-
-```bash
-npx skills add capawesome-team/skills --skill capacitor-platforms
-```
-
-Then use the following prompt:
+Paste the following prompt into your AI tool:
 
 ```
-Use the `capacitor-platforms` skill from `capawesome-team/skills` to add the `@capawesome/capacitor-electron` platform to my project.
+Add the `@capawesome/capacitor-electron` platform to this project, following https://capawesome.io/docs/sdks/capacitor/electron.md. If you cannot run commands, read that page and give me the steps to do it myself.
 ```
 
 If you prefer **Manual Setup**, add the platform by running the following commands:
@@ -323,16 +317,10 @@ Place the tray icon under `electron/assets/`, which already ships inside the pac
 ## Migration
 
 You can use our **AI-Assisted Migration** to migrate from [`@capacitor-community/electron`](https://github.com/capacitor-community/electron).
-Add the [Capawesome Skills](https://github.com/capawesome-team/skills) to your AI tool using the following command:
-
-```bash
-npx skills add capawesome-team/skills --skill capacitor-platforms
-```
-
-Then use the following prompt:
+Paste the following prompt into your AI tool:
 
 ```
-Use the `capacitor-platforms` skill from `capawesome-team/skills` to migrate my project from `@capacitor-community/electron` to `@capawesome/capacitor-electron`.
+Migrate this project from `@capacitor-community/electron` to `@capawesome/capacitor-electron`, following the "Migration" section of https://capawesome.io/docs/sdks/capacitor/electron.md. If you cannot run commands, read that page and give me the steps to do it myself.
 ```
 
 If you prefer **Manual Migration**, perform the following steps:
